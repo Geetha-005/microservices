@@ -15,7 +15,7 @@ const CreateComment = ({ snippet }) => {
       // console.log("Comment posted successfully:", res.data);
       setText(""); // Clear the input field after successful submission
     } catch (error) {
-      console.error("Error posting comment:", error);
+      console.error("Error  posting comment:", error);
     }
   };
 
